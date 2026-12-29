@@ -1042,6 +1042,11 @@ body {
     grid-template-columns: repeat(2, 1fr);
     gap: 10px;
   }
+  .lightbox-content.lightbox-grid img {
+    aspect-ratio: auto;
+    height: auto;
+    object-fit: contain;
+  }
   .lightbox-content.lightbox-grid.lightbox-natural {
     grid-template-columns: 1fr;
   }
