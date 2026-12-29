@@ -1057,9 +1057,6 @@ body {
     height: auto;
     object-fit: contain;
   }
-  .lightbox-content.lightbox-grid.lightbox-natural {
-    grid-template-columns: 1fr;
-  }
   .zoom-modal {
     padding: 16px;
   }
