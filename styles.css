@@ -1041,8 +1041,11 @@ body {
   }
   .lightbox-content {
     margin: 0 auto;
+    width: 100%;
+    max-width: 100%;
   }
-  .lightbox-content.lightbox-grid {
+  .lightbox-content.lightbox-grid,
+  .lightbox-content.lightbox-grid.lightbox-cols-3 {
     width: 100%;
     max-width: 100%;
     min-width: 0;
