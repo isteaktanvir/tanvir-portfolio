@@ -1036,7 +1036,11 @@ body {
 
 @media (max-width: 640px) {
   .lightbox {
-    padding: 56px 12px 24px;
+    padding: 60px 12px 24px;
+    align-items: flex-start;
+  }
+  .lightbox-content {
+    margin: 0 auto;
   }
   .lightbox-content.lightbox-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1050,9 +1054,14 @@ body {
   .lightbox-content.lightbox-grid.lightbox-natural {
     grid-template-columns: 1fr;
   }
+  .zoom-modal {
+    padding: 16px;
+  }
   .zoom-modal img {
-    max-width: 96vw;
-    max-height: 85vh;
+    width: auto;
+    height: auto;
+    max-width: 94vw;
+    max-height: 82vh;
     object-fit: contain;
   }
 }
