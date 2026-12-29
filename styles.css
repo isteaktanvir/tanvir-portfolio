@@ -1029,6 +1029,27 @@ body {
   .lightbox-content.lightbox-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .lightbox-content.lightbox-grid.lightbox-cols-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .lightbox {
+    padding: 56px 12px 24px;
+  }
+  .lightbox-content.lightbox-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .lightbox-content.lightbox-grid.lightbox-natural {
+    grid-template-columns: 1fr;
+  }
+  .zoom-modal img {
+    max-width: 96vw;
+    max-height: 85vh;
+    object-fit: contain;
+  }
 }
 
 .lightbox-story {
@@ -1437,6 +1458,23 @@ html.venom-engaged * {
   .venom-frame {
     display: none;
   }
+}
+
+.exp-phone {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.exp-phone a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.exp-phone a:hover {
+  text-decoration: underline;
 }
 
 .award-badge {
