@@ -89,7 +89,7 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--text-primary);
@@ -170,7 +170,7 @@ body {
 }
 
 .hero-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2.8rem, 5vw, 4.4rem);
   line-height: 1.05;
   font-weight: 700;
@@ -331,7 +331,7 @@ body {
 }
 
 .id-name {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.15rem;
   font-weight: 700;
   color: var(--text-primary);
@@ -382,7 +382,7 @@ body {
   white-space: nowrap;
   width: max-content;
   animation: marqueeScroll 24s linear infinite;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.92rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -418,7 +418,7 @@ body {
 }
 
 .ai-metric-num {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 2.1rem;
   font-weight: 700;
   color: var(--accent);
@@ -515,7 +515,7 @@ body {
 }
 
 .section-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2rem, 3.5vw, 2.75rem);
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -832,7 +832,7 @@ body {
 }
 
 .cv-modal-head h3 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.25rem;
   color: var(--text-primary);
 }
@@ -1079,7 +1079,7 @@ body {
 }
 
 .lightbox-story h4 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.35rem;
   font-weight: 700;
   color: var(--accent);
@@ -1176,7 +1176,7 @@ body {
 }
 
 .process-num {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 1.6rem;
   font-weight: 700;
   color: var(--accent);
@@ -1219,7 +1219,7 @@ body {
 
 .stat-num {
   display: block;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 2rem;
   font-weight: 700;
   color: var(--accent);
@@ -1345,7 +1345,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 700;
   font-size: 1rem;
   flex-shrink: 0;
@@ -1392,7 +1392,7 @@ body {
 }
 
 .collab-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: clamp(2.2rem, 4vw, 3.2rem);
   font-weight: 700;
   margin-bottom: 24px;
